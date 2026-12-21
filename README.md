@@ -2,6 +2,8 @@
 
 A learning and testing site for the Pennsylvania driver's knowledge test. It has no build step and no dependencies.
 
+Live site: https://robicruzo.github.io/PAlicense/
+
 Open `site/index.html` in a browser, or run:
 
     python3 -m http.server 4178 --directory site
@@ -22,3 +24,5 @@ To add a question, put a new row at the end of its group in `bank.js`. The first
 Progress is stored in the browser. Use the Progress page to copy it to another device.
 
 To rebuild the one-file version (`pa-permit-trainer.html`), run `python3 make_single.py`.
+
+Every push to `main` that changes `site/` updates the live site through `.github/workflows/pages.yml`.
